@@ -11,7 +11,7 @@ Welcome to the dart_ipfs wiki! This is the comprehensive documentation for the p
 |------|-------------|
 | [[Installation]] | Get started with dart_ipfs |
 | [[Quick-Start]] | Basic usage examples |
-| [[API-Reference]] | Complete API documentation |
+| [API Reference](https://jxoesneon.github.io/IPFS/) | Complete API documentation |
 | [[Architecture]] | System design and components |
 | [[Configuration]] | All configuration options |
 | [[Troubleshooting]] | Common issues and solutions |
